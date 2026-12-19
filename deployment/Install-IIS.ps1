@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+#Requires -Version 4.0
 #Requires -RunAsAdministrator
 [CmdletBinding()]
 param(
@@ -87,24 +87,31 @@ if ((Get-WebAppPoolState -Name $name).Value -ne 'Started') { Start-WebAppPool -N
 if ((Get-WebsiteState -Name $name).Value -ne 'Started') { Start-Website -Name $name }
 Start-Sleep -Seconds 2
 
-$base = "http://$HostName"
-if ($https) {
-    $base = "https://$HostName"
-} else {
-    Write-Warning "HTTP only. Install a certificate for $HostName in LocalMachine\My and rerun to enable HTTPS."
+if (-not $https) {
+    Write-Warning "HTTP only for now. Get a certificate for $HostName (simple-acme) to enable HTTPS."
+}
+# Check the site locally through IIS, so the test does not depend on DNS or TLS.
+function Get-Local([string]$path, [string]$method = 'GET') {
+    $req = [Net.HttpWebRequest]::Create("http://127.0.0.1$path")
+    $req.Host = $HostName; $req.Method = $method; $req.Timeout = 30000
+    try {
+        $res = $req.GetResponse()
+        $body = ''
+        if ($method -eq 'GET') { $reader = New-Object IO.StreamReader($res.GetResponseStream()); $body = $reader.ReadToEnd(); $reader.Close() }
+        $code = [int]$res.StatusCode; $res.Close()
+        return @{ Code = $code; Body = $body }
+    } catch [Net.WebException] {
+        if ($_.Exception.Response) { return @{ Code = [int]$_.Exception.Response.StatusCode; Body = '' } }
+        return @{ Code = 0; Body = '' }
+    }
 }
 Write-Host '===== RESULT =====' -ForegroundColor Cyan
-try {
-    $home = Invoke-WebRequest "$base/" -UseBasicParsing -TimeoutSec 30
-    if ($home.StatusCode -ne 200 -or $home.Content -notmatch 'drese mih ya doctor') {
-        throw 'Unexpected homepage. Verify the IIS binding.'
-    }
-    foreach ($asset in 'app.js','style.css','assets/duck.svg') {
-        $check = Invoke-WebRequest "$base/$asset" -UseBasicParsing -TimeoutSec 15 -Method Head
-        if ($check.StatusCode -ne 200) { throw "Missing $asset" }
-    }
-    Write-Host "$base - 200 OK" -ForegroundColor Green
-} catch {
-    Write-Host "$base - FAILED - $($_.Exception.Message)" -ForegroundColor Red
-    throw 'Check the IIS binding, DNS, certificate and whether the server can reach its own public hostname.'
+$page = Get-Local '/'
+if ($page.Code -ne 200 -or $page.Body -notmatch 'drese mih ya doctor') {
+    throw "Homepage check failed (status $($page.Code)). Verify the IIS binding."
 }
+foreach ($asset in '/app.js','/style.css','/assets/duck.svg') {
+    $check = Get-Local $asset 'HEAD'
+    if ($check.Code -ne 200) { throw "Missing $asset (status $($check.Code))" }
+}
+Write-Host "http://$HostName - 200 OK" -ForegroundColor Green
