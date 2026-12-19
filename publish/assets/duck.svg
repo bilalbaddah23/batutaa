@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 350">
+ <defs>
+  <linearGradient id="down" x2=".2" y2="1">
+   <stop stop-color="#fff29b"/><stop offset=".62" stop-color="#ffdf58"/><stop offset="1" stop-color="#ffcb43"/>
+  </linearGradient>
+
+ </defs>
+ <g fill="#ffa74a" stroke="#583726" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- feet -->
+  <path d="M106 294c-22 1-47 23-38 35 8 10 56 12 72-6 9-12-11-32-34-29ZM235 294c22 1 47 23 38 35-8 10-56 12-72-6-9-12 11-32 34-29Z"/>
+  <path d="m88 330 6-6m159 6-6-6" stroke="#df732f" stroke-width="3.6"/>
+  <!-- doctor's coat -->
+  <path d="M97 188C50 203 47 249 60 273l13 6-8 31c36 15 79 15 103 6 32 10 80 8 108-6l-5-38c21-31 9-70-31-83Z" fill="#fffefa"/>
+  <path d="M72 275q40 36 96 31 64 5 99-36l5 38q-41 18-103 5-38 10-100-5Z" fill="#dfe9f1" stroke="none"/>
+  <path d="M122 203h96l-47 71Z" fill="#84c7ed"/>
+  <path d="m119 191-21 44 29 3-12 13 54 35-1 30m-49-114 50 84 51-84m-1-8 23 41-29 3 12 13-56 35" fill="#fff" stroke-width="4"/>
+  <circle cx="154" cy="299" r="4.4" fill="#6d8291" stroke-width="2.4"/>
+  <path d="M202 276h42v23q-15 11-42 3Z" stroke-width="3.5" fill="white"/>
+  <path d="m210 274-2-16h9l2 16" fill="#91ccef" stroke-width="3.5"/>
+  <path d="M61 115Q74 40 161 39c64-2 102 26 115 84 26 29 22 66-13 83-41 21-150 24-193 1-30-16-38-54-9-92Z" fill="url(#down)"/>
+  <path d="M62 185c17 16 51 24 108 24 55 0 86-7 108-26-13 27-63 35-108 35-42 0-94-7-108-33Z" stroke="none" fill="#ffbf3f"/>
+  <path d="M76 115q3-11 10-17" stroke="#fff9bf" stroke-width="9"/>
+  <!-- cap -->
+  <g transform="rotate(-11 147 64)">
+   <path fill="#fffefa" d="M69 74C42 58 45 35 75 23 93 17 110 7 133 8c28 0 50 11 75 16 35 7 46 31 19 48l-2 13H73Z"/>
+   <path d="M68 50c1-10 15-15 25-18" fill="none" stroke="#d5efff" stroke-width="8"/>
+   <path d="M69 69q80-24 159-2l-1 17-155 4Z" fill="#5475a3"/>
+   <path d="M70 87c-1-17 158-24 158-4-3 24-119 31-152 12Z" fill="#689dd2"/>
+   <path d="M88 88q26-6 51-6" stroke="#aedaff" stroke-width="4"/>
+   <circle cx="157" cy="51" r="22" fill="#fffaf4" stroke-width="4.8"/>
+   <path stroke="none" fill="#ed5779" d="M157 64c-25-15-8-29 0-18 9-11 25 3 0 18Z"/>
+  </g>
+  <!-- face -->
+  <g stroke="none">
+   <g fill="#492c23">
+    <ellipse cx="107" cy="144" rx="10.7" ry="13.2"/>
+    <ellipse cx="229" cy="144" rx="10.7" ry="13.2"/>
+   </g>
+   <g fill="white"><circle cx="104" cy="139" r="3.7"/><circle cx="226" cy="139" r="3.7"/></g>
+   <g fill="#ff9680"><ellipse cx="84" cy="167" rx="20" ry="11"/><ellipse cx="253" cy="167" rx="20" ry="11"/></g>
+   <path d="m78 164-3 5m12-5-3 5m163-5-3 5m12-5-3 5" stroke="#ffdbb1" stroke-width="3.6"/>
+  </g>
+  <path d="M138 165q31-24 61 0c-3 27-56 27-61 0Z" fill="#f08236" stroke-width="4.5"/>
+  <path d="M138 154c13-2 15-12 30-12 15 0 19 10 30 12 11 2 13 12 1 16-18 6-45 5-61 0-13-4-11-14 0-16Z" fill="#ffad43" stroke-width="4.5"/>
+  <path d="M158 152q6-4 12-3" stroke="#ffe189" stroke-width="4"/>
+  <!-- sleeves -->
+  <path d="M79 207q-36 31-16 60l26-18" fill="#fff" stroke-width="5"/>
+  <path d="M263 208q36 31 16 60l-26-18" fill="#fff" stroke-width="5"/>
+  <path d="M84 238c30 5 32 49-6 44-23-4-13-46 6-44ZM252 238c-26 7-29 49 9 43 24-5 12-47-9-43Z" fill="url(#down)" stroke-width="5"/>
+  <!-- stethoscope -->
+  <path d="M108 206q-5 22 3 53 15 33 37 6M225 208q-3 14 0 27" stroke="#413334" stroke-width="7" fill="none"/>
+  <path d="M108 206q-5 22 3 53 15 33 37 6M225 208q-3 14 0 27" stroke="#617d96" stroke-width="3.5" fill="none"/>
+  <circle cx="224" cy="244" r="13" fill="#81abc8" stroke-width="4"/>
+  <circle cx="224" cy="244" r="6" fill="#effaff" stroke="none"/>
+  <!-- heart pin -->
+  <path d="M223 298c-4-3-17-11-11-18 4-4 9-2 11 2 3-4 9-6 12-1 4 7-8 15-12 17Z" fill="#ff7193" stroke-width="2.6"/>
+ </g>
+</svg>

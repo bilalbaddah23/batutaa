@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff8e9">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Batutaa ♡</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="camera" viewBox="0 0 24 24">
+      <path d="M3 8q0-2 2-2h3l2-3h5l2 3h2q2 0 2 2v10q0 2-2 2H5q-2 0-2-2Z"/><circle cx="12" cy="13" r="4"/>
+    </symbol>
+    <symbol id="pad" viewBox="0 0 24 24">
+      <path d="M8 5h8q4 0 5 6l1 6c.3 3-2.6 4.3-4.5 2L15 16H9l-2.5 3c-2 2.3-4.8 1-4.5-2l1-6q1-6 5-6Z"/><path d="M6 11h4m-2-2v4m7-1h.1M18 10h.1"/>
+    </symbol>
+    <symbol id="volume" viewBox="0 0 24 24">
+      <path d="M3 9h4l5-5v16l-5-5H3Z"/><path d="M16 9q3 3 0 6m3-9q6 6 0 12"/>
+    </symbol>
+    <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Zm13 1 5 5m0-5-5 5"/></symbol>
+    <symbol id="gift" viewBox="0 0 24 24"><path d="M3 8h18v4H3Zm2 4v9h14v-9M12 8v13m0-13C3 8 5 2 8 3q3 0 4 5c9 0 7-6 4-5q-3 0-4 5Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 40 40"><path d="M20 36C16 32 0 21 3 11 6 1 16 5 20 12 24 4 35 1 37 11 39 21 25 33 20 36Z" fill="currentColor"/></symbol>
+    <symbol id="spark" viewBox="0 0 40 48"><path d="M20 3C24 17 25 19 37 24 25 28 23 30 20 45 16 31 14 29 3 24 15 19 17 16 20 3Z" fill="#ffdb57" stroke="#e5a130" stroke-width="2.7" stroke-linejoin="round"/></symbol>
+    <symbol id="flower" viewBox="0 0 60 60">
+      <path d="M21 16C22-2 40-2 40 17 56 8 65 25 48 33 65 41 51 58 38 46 37 63 17 59 20 43 3 53-3 33 12 29-5 22 8 5 21 16Z" fill="white" stroke="#eac984" stroke-width="2.7"/><circle cx="30" cy="30" r="9" fill="#ffda50" stroke="#eab038" stroke-width="2"/>
+    </symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <div class="page">
+    <header>
+      <div class="logo"><img src="assets/icon.svg" alt="">Batutaa</div>
+      <nav aria-label="Surprises">
+        <button data-action="album"><svg><use href="#camera"/></svg><span>Photo album</span></button>
+        <button id="surprise"><svg><use href="#gift"/></svg><span>Surprise</span></button>
+        <button id="sound" class="round" aria-label="Sound" aria-pressed="true" title="Mute sounds"><svg><use href="#volume"/></svg></button>
+      </nav>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>Hey, <span>gorgeous!</span>
+          <svg class="rays" viewBox="0 0 64 68" aria-hidden="true"><path d="M43 22 31 4M28 38 4 29m21 26L8 59"/></svg>
+          <svg class="love" viewBox="0 0 82 84" aria-hidden="true"><use href="#heart" x="15" width="59" height="59" transform="rotate(16 44 28)"/><use href="#heart" x="2" y="51" width="32" height="32" transform="rotate(-12 18 67)"/></svg>
+        </h1>
+        <p>drese mih ya doctor</p>
+      </div>
+      <div class="scene">
+        <div class="doodles" aria-hidden="true">
+          <svg class="flower f1"><use href="#flower"/></svg><svg class="flower f2"><use href="#flower"/></svg>
+          <svg class="star s1"><use href="#spark"/></svg><svg class="star s2"><use href="#spark"/></svg>
+          <svg class="star s3"><use href="#spark"/></svg><svg class="star s4"><use href="#spark"/></svg>
+          <svg class="heart h1"><use href="#heart"/></svg><svg class="heart h2"><use href="#heart"/></svg>
+          <svg class="trail left" viewBox="0 0 300 150"><path d="M-12 30c68-10 116 135 181 88s-51-92-43-39 121 26 171-69"/></svg>
+          <svg class="trail right" viewBox="0 0 300 150"><path d="M4 100c78 48 177-45 133-73-45-28-61 103 62 67S268 16 313 10"/></svg>
+        </div>
+        <button class="print then" data-photo="0" aria-label="Open childhood photo">
+          <span class="picture">
+            <img src="assets/hooray.png" alt="Little you cheering with both arms up">
+            <svg class="mini"><use href="#spark"/></svg><svg class="mini"><use href="#spark"/></svg>
+          </span>
+          <span class="label">tiny you <svg><use href="#heart"/></svg></span>
+        </button>
+        <div class="messenger">
+          <button id="duck" aria-label="Tap the duck for a surprise">
+            <img src="assets/duck.svg" alt="A yellow duck in a white doctor’s coat with a stethoscope and a heart badge">
+          </button>
+          <span class="hint" aria-hidden="true">tap me!<svg viewBox="0 0 66 42"><path d="M4 3Q11 41 61 32m-12-9 12 9-12 8"/></svg></span>
+          <output id="quip" hidden></output>
+        </div>
+        <button class="print now" data-photo="5" aria-label="Open recent photo">
+          <span class="picture">
+            <img src="assets/sunshine.png" alt="You smiling in a selfie">
+            <svg class="mini"><use href="#heart"/></svg><svg class="mini"><use href="#heart"/></svg>
+          </span>
+          <span class="label">you now <svg><use href="#heart"/></svg></span>
+        </button>
+      </div>
+      <button class="primary" data-action="games"><svg><use href="#pad"/></svg>Play duck games</button>
+    </main>
+    <footer>made with <svg><use href="#heart"/></svg> and a few quacks</footer>
+  </div>
+  <dialog id="games" aria-labelledby="games-title">
+    <button class="close round" aria-label="Close games"><svg><use href="#x"/></svg></button>
+    <h2 id="games-title">Pick a game</h2>
+    <button class="choice" data-action="game"><img src="assets/duck.svg" alt=""><span>Heart catcher<small>Catch 10 hearts on two tiny legs.</small></span><svg><use href="#next"/></svg></button>
+    <button class="choice" data-action="boop"><img src="assets/icon.svg" alt=""><span>Boop the duck<small>Tap the duck. Spare the carrots.</small></span><svg><use href="#next"/></svg></button>
+    <button class="choice" data-action="clinic"><img src="assets/chef.png" alt=""><span>Doctor Batutaa<small>Three patients. Zero medical sense.</small></span><svg><use href="#next"/></svg></button>
+  </dialog>
+  <dialog id="boop" aria-labelledby="boop-title">
+    <button class="close round" aria-label="Close game"><svg><use href="#x"/></svg></button>
+    <h2 id="boop-title">Boop the duck</h2>
+    <div class="stats"><span>Boops <b id="points">0</b></span><span>Time <b id="clock">15s</b></span></div>
+    <div id="holes"></div>
+    <p id="report" aria-live="polite">Get 10 boops in 15 seconds. Each carrot costs a point!</p>
+    <button class="primary" id="begin">Start game</button>
+    <button class="link" data-action="games">All games</button>
+  </dialog>
+  <dialog id="clinic" aria-labelledby="clinic-title">
+    <button class="close round" aria-label="Close clinic"><svg><use href="#x"/></svg></button>
+    <h2 id="clinic-title">Doctor Batutaa</h2>
+    <img id="patient" alt="">
+    <h3 id="case"></h3>
+    <p id="problem" aria-live="polite"></p>
+    <div id="answers"></div>
+    <button class="link" data-action="games">All games</button>
+  </dialog>
+  <dialog id="album" aria-labelledby="album-title">
+    <button class="close round" aria-label="Close album"><svg><use href="#x"/></svg></button>
+    <h2 id="album-title">The cutie archives</h2>
+    <div class="slide">
+      <button class="round back" aria-label="Previous photo"><svg><use href="#next"/></svg></button>
+      <figure aria-live="polite">
+        <div id="frame"><img id="photo" alt=""></div>
+        <figcaption></figcaption>
+      </figure>
+      <button class="round forward" aria-label="Next photo"><svg><use href="#next"/></svg></button>
+    </div>
+    <div id="dots"></div>
+    <button class="link" data-action="games"><svg><use href="#pad"/></svg>Play duck games</button>
+  </dialog>
+  <dialog id="game" aria-labelledby="game-title">
+    <button class="close round" aria-label="Close game"><svg><use href="#x"/></svg></button>
+    <h2 id="game-title">Heart catcher</h2>
+    <div class="stats"><span>Hearts <b id="score">0 / 10</b></span><span>Time <b id="time">30s</b></span></div>
+    <div id="pond" tabindex="0" role="group" aria-label="Catch falling hearts. Use the left and right arrow keys or move your finger or mouse.">
+      <img id="player" alt="" src="assets/duck.svg" draggable="false">
+      <div id="challenge">
+        <h3>One duck. Ten hearts.</h3>
+        <p>Catch 10 hearts in 30 seconds. The duck claims it’s easy. He has never tried.</p>
+        <button id="start" class="primary">Start game</button>
+      </div>
+    </div>
+    <p class="instructions">Move with your finger, mouse or ← → keys.</p>
+    <button class="link" data-action="games"><svg><use href="#pad"/></svg>All games</button>
+  </dialog>
+</body>
+</html>
