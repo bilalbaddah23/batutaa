@@ -19,7 +19,11 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$dir\deployment\Install
 
 If you copied the files yourself, skip the clone and run only the installer command with the correct `$dir`. The `publish` and `deployment` folders should be siblings. Only `publish` is the web root. Keep the deployment scripts and Git metadata outside it.
 
-The installer creates a dedicated site and app pool named `batutaa`, grants read and execute access, and checks the homepage and key assets. It leaves other sites alone. Static files need no writable App_Data directory or /health route.
+The installer creates a dedicated site and app pool named `batutaa`, grants read and execute access, and checks the homepage and key assets. It leaves other sites alone. The static health page at `/health` returns `batutaa OK`.
+
+### BusinessWebsites deployment block
+
+Once the project is in `C:\Sites\BusinessWebsites\batutaa`, use [Deploy-Batutaa.ps1](deployment/Deploy-Batutaa.ps1) as the complete deployment block. Run it as Administrator in Windows PowerShell 5.1. It calls the installer, sets the standard publish and App_Data permissions, restarts the pool, then checks HTTPS at `/health`. The check requires a working HTTPS certificate and a reachable hostname. It reports HTTP-only setups as failed. The site itself stores no data in App_Data.
 
 ### Hostname and HTTPS
 
